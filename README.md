@@ -1,0 +1,1 @@
+pyNESCOM is intended to share all the scripts used in the development of the New England SCHISM Ocean Model (NESCOM), which is a regional configuration of the unstructured ocean model SCHISM (https://schism-dev.github.io/schism/master/index.html). It includes scripts used to build the grid, pre-processing functions and post-processing and analysis scripts.
