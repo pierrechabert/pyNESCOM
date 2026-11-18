@@ -12,4 +12,5 @@ If any steps of the processing scripts need clarification, do not hesitate to co
 
 References:
 Zhang, Yinglong J., et al. "Seamless cross-scale modeling with SCHISM." Ocean Modelling 102 (2016): 64-81.
-https://gist.github.com/ycopin/3342888#file-taylordiagram-py, DOI: 10.5281/zenodo.5548061
+
+Taylor diagram scripts from: https://gist.github.com/ycopin/3342888#file-taylordiagram-py, DOI: 10.5281/zenodo.5548061
