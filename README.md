@@ -4,7 +4,7 @@ This repository includes scripts used to build the grid, pre-processing function
 
 The preprocessing folder includes python scripts used for building the files necessary for NESCOM simulations. It uses other already-existing python libraries such as OCSMesh (https://github.com/noaa-ocs-modeling/OCSMesh), pylibs (https://github.com/wzhengui/pylibs) and pyschism (https://github.com/schism-dev/pyschism). The names should be rather explicit and scripts are annotated. 
 
-The postprocessing folder inclues scripts that extracts sea level time series from other ocean models (e.g. DOPPIO, OSOM, Mercator, STOFS2D) and compare them and NESCOM against Tide Gauges observations across New England stations, through several statistical performance metrics.
+The postprocessing folder includes scripts that extracts sea level time series from other ocean models (e.g. DOPPIO, OSOM, Mercator, STOFS2D) and compare them and NESCOM against Tide Gauges observations across New England stations, through several statistical performance metrics.
 
 The associated dataset is accessible at the following public access link: 10.5281/zenodo.24349610.
 
