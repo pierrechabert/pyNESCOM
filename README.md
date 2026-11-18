@@ -1,1 +1,11 @@
-pyNESCOM is intended to share all the scripts used in the development of the New England SCHISM Ocean Model (NESCOM), which is a regional configuration of the unstructured ocean model SCHISM (https://schism-dev.github.io/schism/master/index.html). It includes scripts used to build the grid, pre-processing functions and post-processing and analysis scripts.
+pyNESCOM is intended to share all the scripts used in the development of the New England SCHISM Ocean Model (NESCOM), which is a 2D regional configuration of the unstructured ocean model SCHISM (Zhang et al. 2016, https://schism-dev.github.io/schism/master/index.html). The model covers the Northeastern part of the United States of America with a focus (hourly) on sea level. Simulations were made from September 2021 to December 2025. 
+
+This library includes scripts used to build the grid, pre-processing functions and post-processing and analysis scripts.
+
+The preprocessing folder includes python scripts used for building the files necessary for NESCOM simulations. It uses other already-existing python libraries such as OCSMesh (https://github.com/noaa-ocs-modeling/OCSMesh), pylibs (https://github.com/wzhengui/pylibs) and pyschism (https://github.com/schism-dev/pyschism). The names should be rather explicite and every step of the scripts is annotated. 
+
+The postprocessing folder inclues scripts that extracts sea level time series from other ocean models (e.g. DOPPIO, OSOM, Mercator, STOFS2D) and compare them and NESCOM against Tide Gauges observations across New England stations, through several statistical performance metrics.
+
+The associated dataset is accessible at the following public access link: 10.5281/zenodo.24349610.
+
+If any steps of the processing scripts need clarification, do not hesitate to contact me!
