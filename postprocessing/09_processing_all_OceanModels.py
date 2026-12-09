@@ -149,7 +149,6 @@ class TaylorDiagram(object):
 
         return contours
 
-
 def compute_stat_metrics(observed, predicted):
     corr = pearsonr(predicted, observed)[0]
     ME = np.mean(predicted - observed)
@@ -165,9 +164,6 @@ def detide_ts(time, elev, lat0):
 
 
 def butter_lowpass_30h(times, values, cutoff_hours=30, order=4):
-    
-    #times, values = times0[~np.isnan(values0)], values0[~np.isnan(values0)]
-    
     # Infer hourly sampling (in hours)
     dt = (times[1] - times[0]).total_seconds() / 3600.0
     fs = 1.0 / dt  # cycles per hour
@@ -175,40 +171,6 @@ def butter_lowpass_30h(times, values, cutoff_hours=30, order=4):
     normal_cutoff = (1.0 / cutoff_hours) / nyq
     b, a = butter(order, normal_cutoff, btype='low')
     return filtfilt(b, a, values)
-
-def plot1(time_TG, elev_TG, time_MOD, elev_MOD, stat_metrics, xlims=None, label=None, title=None):
-
-    if xlims!=None:
-        xlim1a, xlim2a, xlim1b, xlim2b = xlims
-    ## plot
-    plt.figure(figsize=(10,4)); plt.suptitle(station_choice)
-    plt.subplot(211)
-    plt.plot(time_TG, elev_TG, c='k', lw=4, label='TG')
-    plt.plot(time_MOD, elev_MOD, c='C0', lw=2, label=label)
-    plt.title(title + ' r=%.2f; ME=%.2f; RMSE=%.2f' % stat_metrics)
-    plt.legend()
-    
-    plt.subplot(223)
-    plt.plot(time_TG, elev_TG, c='k', lw=4)
-    plt.plot(time_MOD, elev_MOD, c='C0', lw=2)
-    if xlims!=None:
-        plt.xlim(xlim1a, xlim2a)
-    
-    plt.subplot(224)
-    plt.plot(time_TG, elev_TG, c='k', lw=4)
-    plt.plot(time_MOD, elev_MOD, c='C0', lw=2)
-    if xlims!=None:
-        plt.xlim(xlim1b, xlim2b)
-    
-    return()
-
-def plot2(x1, x2, c='C0', ax=None):
-    if ax==None:
-        plt.figure(figsize=(6,6))
-    plt.plot(x1, x2, '.', c=c)
-    plt.grid()
-    plt.axline((0,0), slope=1, c='grey')
-    return()
 
 def percentiles_diff(o1, m1):
 
@@ -224,14 +186,7 @@ def percentiles_diff(o1, m1):
         rel_diff_9ithperc_o1_m1[i] = (m1_9ithperc - o1_9ithperc)/o1_9ithperc * 100
 
     return(val_9ithperc, rel_diff_9ithperc_o1_m1)
-    
-def plot_percentiles_diff(val_9ithperc, rel_diff_9ithperc_o1_m1, ax, c, label):
-    
-    plt.axvline(0, linestyle='--', c='grey')
-    plt.plot(rel_diff_9ithperc_o1_m1, val_9ithperc, linestyle='-', marker='.', c=c, label=label)
-    #plt.xlabel('Relative difference (%)'); plt.ylabel('Percentile')
-    #plt.xlim(-50,100)
-    return()
+
 
 ### that's where all the time series exported previously are stored:
 datapath_allOceanModels = './'
