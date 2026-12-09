@@ -10,9 +10,15 @@ The associated dataset is accessible at the following public access link: 10.528
 
 If any steps of the processing scripts need clarification, do not hesitate to contact me!
 
-Contact: pierre_chabert@brown.edu 
+Contact: 
+pierre_chabert@brown.edu 
+
+Data available at: 
+https://doi.org/10.5281/zenodo.24349610
 
 References:
 Zhang, Yinglong J., et al. "Seamless cross-scale modeling with SCHISM." Ocean Modelling 102 (2016): 64-81.
 
-Taylor diagram scripts from: https://gist.github.com/ycopin/3342888#file-taylordiagram-py, DOI: 10.5281/zenodo.5548061
+Taylor diagram scripts from: 
+https://gist.github.com/ycopin/3342888#file-taylordiagram-py
+DOI: 10.5281/zenodo.5548061
