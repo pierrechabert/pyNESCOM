@@ -1,4 +1,4 @@
-pyNESCOM is a repository intended to share all the scripts used in the development of the New England SCHISM Ocean Model (NESCOM), a 2D regional configuration of the unstructured ocean model SCHISM (Zhang et al. 2016, https://schism-dev.github.io/schism/master/index.html). The model covers the Northeastern part of the United States of America with a focus (hourly) on sea level. Simulations were made from September 2021 to December 2025. 
+pyNESCOM is a repository intended to share all the scripts used in the development of the New England SCHISM Ocean Model (NESCOM), a 2D regional configuration of the unstructured ocean model SCHISM (Zhang et al. 2016, https://schism-dev.github.io/schism/master/index.html). The model covers the Northeastern part of the United States of America with a focus on (hourly) sea level. Simulations were made from September 2021 to December 2025. 
 
 This repository includes scripts used to build the grid, pre-processing functions and post-processing and analysis scripts.
 
